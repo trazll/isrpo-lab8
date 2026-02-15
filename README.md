@@ -9,8 +9,10 @@
 
 ## Структура проекта
 - `img/` — папка для скриншотов результата выполнения
-- `grid.css` — CSS-стили для работы с Grid Layout
-- `index.html` — основной HTML-файл с примерами из лабораторной
+- `grid.css` - CSS-стили для работы
+- `gridPractice.css` - CSS-стиль для gridPractice.html
+- `gridPractice.html` - HTML-файл с выполненными примерами
+- `index.html` — HTML-файл с примерами из лабораторной
 - `grid-practice.html` — HTML-файл для выполнения самостоятельного задания
 - `README.md` — описание лабораторной работы
 
