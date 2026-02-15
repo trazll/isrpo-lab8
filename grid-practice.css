@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: grid;
+    height: 100vh;
+    gap: 10px;
+    padding: 10px;
+    grid-template-columns: 200px 1fr 300px;
+    grid-template-rows: auto 200px 200px 1fr auto;
+    grid-template-areas: 
+        "header header header"
+        "sidebar main widget1"
+        "sidebar main widget2"
+        "sidebar main main"
+        "footer footer footer";
+}
+
+.header {
+    grid-area: header;
+    background: #333;
+    color: #fff;
+    padding: 20px;
+}
+.sidebar { 
+    grid-area: sidebar;
+    background: #f4f4f4;
+    padding: 20px; 
+}
+.main {
+    grid-area: main; 
+    background: #fff; 
+    border: 1px solid #ccc; 
+    padding: 20px; 
+}
+.widget-1 { 
+    grid-area: widget1; 
+    background: #ffdede; 
+    padding: 20px; 
+}
+.widget-2 {
+    grid-area: widget2; 
+    background: #deefff; 
+    padding: 20px; 
+}
+.footer {
+    grid-area: footer; 
+    background: #333; 
+    color: #fff; 
+    padding: 20px; 
+}
